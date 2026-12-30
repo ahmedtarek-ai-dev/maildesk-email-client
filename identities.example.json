@@ -1,0 +1,11 @@
+[
+  {
+    "user": "your-generated-name@ethereal.email",
+    "pass": "REPLACE_WITH_A_TEMPORARY_ETHEREAL_PASSWORD",
+    "smtp_host": "smtp.ethereal.email",
+    "smtp_port": 587,
+    "imap_host": "imap.ethereal.email",
+    "imap_port": 993,
+    "note": "Example shape only. Generate a real disposable account in the app; never commit real credentials."
+  }
+]
