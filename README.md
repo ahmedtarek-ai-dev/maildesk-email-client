@@ -1,6 +1,6 @@
 # MailDesk — SMTP / IMAP Email Client
 
-A Python desktop email client built for **Computer Networks (00207N) — Fall 2025, Alexandria National University (Faculty of Computing and Data Science)**. It sends mail over SMTP, fetches the newest message over IMAP, reports every operation to a small local TCP notification server, and was analysed end-to-end with Wireshark captures and performance measurements.
+A Python desktop email client built for **Computer Networks (00207N) — Fall 2026, Alexandria National University (Faculty of Computing and Data Science)**. It sends mail over SMTP, fetches the newest message over IMAP, reports every operation to a small local TCP notification server, and was analysed end-to-end with Wireshark captures and performance measurements.
 
 The GUI is a modern CustomTkinter console: every real protocol step is shown live in an execution pipeline, with animated packet flow in the header banner, live logs, connection status, and application-layer metrics.
 
@@ -148,7 +148,7 @@ Live Ethereal send/fetch was verified during development (account generation, SM
 - No email operation runs at startup; connection dots honestly report "Not tested" until a real operation succeeds in the current session. The notification dot reflects a local TCP probe.
 - Auto-check uses the account fields as they were when it was enabled; re-toggle it after changing accounts. Interval changes apply from the next cycle.
 
-## Team (Computer Networks 00207N — Fall 2025)
+## Team (Computer Networks 00207N — Fall 2026)
 
 | Member | Student ID |
 |---|---|
